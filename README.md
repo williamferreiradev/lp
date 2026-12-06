@@ -1,6 +1,6 @@
 # Data Impetus
 
-Landing page em Nuxt 4 para o curso Do Prompt à Produção.
+Landing page em Nuxt 4 para a mentoria, o curso Do Prompt à Produção e as skills da Data Impetus.
 
 ## Rodar no Windows
 
@@ -18,6 +18,7 @@ A saída fica em `.output/public`.
 - `app/pages/index.vue` compõe a landing page.
 - `app/components/site/Header.vue` reúne a navegação e a Hero.
 - `app/components/landing/` contém as seções e partes da demonstração.
+- `app/data/build-showcase.ts` define os três arquivos que montam a prévia animada.
 - `app/components/ui/` reúne botões e títulos reutilizados.
 - `app/data/landing.ts` centraliza listas e links.
 - `app/assets/css/base.css` define paleta, tipografia e estilos de base. Os estilos de cada componente ficam em seu próprio arquivo.

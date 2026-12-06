@@ -39,7 +39,15 @@ export const resources = [
   },
 ]
 
+export const skills = [
+  { name: 'Landing pages', title: 'Montagem de páginas', description: 'Organize a página em componentes e defina o que precisa ser conferido no navegador.', example: 'Separe o header, a hero e as ofertas. Teste os CTAs e a largura de celular.' },
+  { name: 'Revisão', title: 'Revisão de alterações', description: 'Confira se a IA respeitou o escopo e identifique o que precisa ser testado.', example: 'Compare o diff com o pedido e liste as mudanças que afetaram estilos ou componentes compartilhados.' },
+  { name: 'Automações', title: 'Desenho de fluxos', description: 'Mapeie gatilhos, etapas, falhas e a passagem para uma pessoa quando necessário.', example: 'Desenhe o fluxo do novo lead. Registre o que acontece se faltar um contato ou se o CRM falhar.' },
+]
+
 export const faqs = [
+  { question: 'Como consulto a mentoria?', answer: 'Me chame no Instagram e conte o que você quer construir. Assim podemos conversar sobre o projeto e o formato de acompanhamento.' },
+  { question: 'Onde consulto as skills disponíveis?', answer: 'Use o botão na seção de skills para me chamar no Instagram e contar qual tarefa você quer repetir com IA.' },
   { question: 'Para quem é o curso?', answer: 'Para quem já programa e usa IA para criar software. O foco é conseguir organizar e evoluir projetos com controle.' },
   { question: 'Componentização extrema serve só para sites?', answer: 'A ideia vale também para apps e sistemas internos. Você pode separar cadastro, permissões, acesso a dados e outras responsabilidades com limites claros.' },
   { question: 'Preciso usar Claude Code?', answer: 'Os exemplos partem do ambiente de trabalho do Will. A prática de delimitar tarefas e revisar mudanças também se aplica a ferramentas como Cursor e GPT.' },

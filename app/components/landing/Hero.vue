@@ -1,17 +1,18 @@
 <template>
   <section class="hero" aria-labelledby="hero-heading">
+    <LandingHeroBackdrop />
     <div class="wrap grid">
       <div class="copy">
-        <p class="eyebrow"><span aria-hidden="true"></span> CURSO PARA DEVS</p>
-        <h1 id="hero-heading">Crie sistemas com IA que você consegue mudar <em>sem refazer tudo.</em></h1>
-        <p class="intro">Aprenda <strong>componentização extrema</strong> para construir sites, apps e sistemas com IA. Organize o código em partes claras e saiba o que pedir, o que revisar e como desfazer uma mudança.</p>
+        <p class="eyebrow"><span aria-hidden="true"></span> COM WILLIAM FERREIRA</p>
+        <h1 id="hero-heading">Construa projetos com IA, <em>da ideia à produção.</em></h1>
+        <p class="intro">Traga seu projeto para a <strong>mentoria</strong>, aprenda componentização extrema no <strong>curso</strong> ou use <strong>skills</strong> para orientar a IA nas tarefas que você repete.</p>
         <div class="buttons">
-          <UiActionLink href="#curso">Conhecer o curso</UiActionLink>
-          <UiActionLink href="#exemplo" variant="secondary">Ver a demonstração</UiActionLink>
+          <UiActionLink href="#mentoria">Conhecer a mentoria</UiActionLink>
+          <UiActionLink href="#curso" variant="secondary">Ver o curso</UiActionLink>
+          <UiActionLink href="#skills" variant="secondary">Explorar skills</UiActionLink>
         </div>
-        <p class="byline">Com William Ferreira <span>·</span> Data Impetus</p>
       </div>
-      <LandingDemo />
+      <LandingBuildShowcase />
     </div>
   </section>
 </template>
@@ -26,8 +27,6 @@ h1 { font-size: clamp(2.6rem, 5.3vw, 5rem); line-height: 1.02; letter-spacing: -
 em { color: var(--accent); font-style: normal; }
 .intro { color: var(--muted); margin-top: 22px; max-width: 48ch; font-size: clamp(1rem, 1.5vw, 1.125rem); }
 strong { color: var(--text); }
-.buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-block: 26px 18px; }
-.byline { color: var(--muted); font-size: .875rem; }
-.byline span { color: var(--accent); padding-inline: 5px; }
+.buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
 @media (max-width: 880px) { .grid { grid-template-columns: 1fr; } h1 { max-width: 16ch; } }
 </style>

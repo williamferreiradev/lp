@@ -4,12 +4,12 @@
       <div class="wrap inner">
         <SiteBrand />
         <nav aria-label="Navegação principal">
-          <a href="#metodo">Método</a>
+          <a href="#mentoria">Mentoria</a>
           <a href="#curso">Curso</a>
-          <a href="#materiais">Materiais</a>
+          <a href="#skills">Skills</a>
           <a href="#sobre">Sobre</a>
         </nav>
-        <UiActionLink class="top-action" href="#curso">Conhecer o curso</UiActionLink>
+        <UiActionLink class="top-action" href="#mentoria">Quero mentoria</UiActionLink>
       </div>
     </div>
     <LandingHero />

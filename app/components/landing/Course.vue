@@ -3,7 +3,7 @@ import { direct } from '~/data/landing'
 </script>
 
 <template>
-  <section id="curso" class="section" aria-labelledby="course-title">
+  <section id="curso" class="section course-section" aria-labelledby="course-title">
     <div class="wrap">
       <div class="course">
         <div>
@@ -20,6 +20,7 @@ import { direct } from '~/data/landing'
 </template>
 
 <style scoped>
+.course-section { padding-top: 0; }
 .course { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(22px, 6vw, 72px); align-items: center; padding: clamp(20px, 5vw, 52px); border: 1px solid #6a3036; border-radius: 12px; background: radial-gradient(ellipse at 0% 0%, #431e24, transparent 78%), #18181b; }
 .cta { margin-top: 23px; }
 .cta p { margin-top: 12px; color: var(--muted); font-size: .875rem; }
