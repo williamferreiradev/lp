@@ -1,9 +1,9 @@
 <script setup lang="ts">
 useSeoMeta({
-  title: 'Mentoria, curso e skills de IA | Data Impetus',
-  description: 'Construa sites, apps e sistemas com IA. Mentoria com William Ferreira, curso de componentização extrema e skills para seu fluxo de trabalho.',
-  ogTitle: 'Construa projetos com IA | Data Impetus',
-  ogDescription: 'Do projeto à produção com William Ferreira. Conheça a mentoria, o curso e as skills da Data Impetus.',
+  title: 'Data Impetus | Estratégia, sistemas e conteúdo com IA',
+  description: 'William Ferreira desenha e implementa soluções com IA. Conheça a consultoria, sites, apps, automações, skills e produção de conteúdo da Data Impetus.',
+  ogTitle: 'Data Impetus | Estratégia, sistemas e conteúdo com IA',
+  ogDescription: 'Da estratégia ao primeiro sistema funcionando. Descubra como a Data Impetus conecta IA à operação do seu negócio.',
   ogType: 'website',
 })
 </script>
@@ -13,14 +13,14 @@ useSeoMeta({
   <SiteHeader />
   <main id="conteudo">
     <LandingProof />
+    <LandingAbout />
+    <LandingOffers />
     <LandingMentorship />
     <LandingCourse />
     <LandingSkills />
     <LandingProblem />
     <LandingMethod />
-    <LandingOffers />
     <LandingResources />
-    <LandingAbout />
     <LandingFaq />
     <LandingClosing />
   </main>

@@ -1,11 +1,13 @@
+<script setup lang="ts">
+import { direct } from '~/data/landing'
+</script>
+
 <template>
-  <section class="section close" aria-labelledby="closing-title">
+  <section id="contato" class="section close" aria-labelledby="closing-title">
     <div class="wrap inner">
-      <UiSectionHeading id="closing-title" title="O que você quer construir com IA?" description="Comece com o projeto que você já tem em mente." />
+      <UiSectionHeading id="closing-title" title="Me conta o que você quer tirar do papel." description="Como funciona sua operação hoje? Onde você perde mais tempo ou oportunidade? A partir daí, a gente conversa sobre a primeira entrega que faz sentido para o seu negócio." />
       <div class="actions">
-        <UiActionLink href="#mentoria">Conhecer a mentoria</UiActionLink>
-        <UiActionLink href="#curso" variant="secondary">Ver o curso</UiActionLink>
-        <UiActionLink href="#skills" variant="secondary">Explorar skills</UiActionLink>
+        <UiActionLink :href="direct" external>Quero conversar com o Will</UiActionLink>
       </div>
     </div>
   </section>

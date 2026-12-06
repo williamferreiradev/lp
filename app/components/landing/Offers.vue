@@ -1,21 +1,25 @@
 <script setup lang="ts">
 import { direct } from '~/data/landing'
+import { offerGroups } from '~/data/offers'
 </script>
 
 <template>
-  <section class="other" aria-labelledby="offers-title">
+  <section id="ofertas" class="section catalog" aria-labelledby="offers-title">
     <div class="wrap">
-      <UiSectionHeading id="offers-title" title="Outras formas de trabalhar com IA" />
-      <div class="offers">
-        <LandingOfferCard title="Consultoria Data Impetus" audience="Para empresas" description="Mapeie processos e implemente automações de atendimento, qualificação de leads e CRM com critérios de revisão definidos pela sua equipe." action="Conversar sobre consultoria" :href="direct" />
-        <LandingOfferCard title="Edita com IA" audience="Para criadores" description="Da ideia ao corte final. Use IA para roteiro, edição e legendas com controle sobre o ritmo e a narrativa." action="Consultar o curso de edição" :href="direct" />
-      </div>
+      <UiSectionHeading id="offers-title" title="O que você quer colocar pra funcionar?" description="Da estratégia à entrega, encontre a solução para o próximo passo do seu negócio." />
+      <section v-for="group in offerGroups" :key="group.id" class="group" :aria-labelledby="group.id">
+        <h3 :id="group.id">{{ group.title }}</h3>
+        <div class="offers">
+          <LandingOfferCard v-for="offer in group.items" :key="offer.title" v-bind="offer" :href="direct" />
+        </div>
+      </section>
     </div>
   </section>
 </template>
 
 <style scoped>
-.other { padding-bottom: clamp(62px, 8vw, 104px); }
-.offers { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 26px; }
-@media(max-width: 690px) { .offers { grid-template-columns: 1fr; } }
+.catalog { background: #141416; border-block: 1px solid var(--line); }
+.group { margin-top: clamp(27px, 4vw, 47px); }
+.group h3 { margin-bottom: 13px; color: #f3c7ca; font-size: clamp(1.2rem, 2.5vw, 1.65rem); }
+.offers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 13px; }
 </style>

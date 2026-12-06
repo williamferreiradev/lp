@@ -5,25 +5,36 @@ import { instagram } from '~/data/landing'
 <template>
   <section id="sobre" class="section" aria-labelledby="about-title">
     <div class="wrap layout">
-      <div class="profile">
-        <div class="monogram" aria-hidden="true">WF</div>
-        <SiteBrand />
-      </div>
       <div>
-        <UiSectionHeading id="about-title" label="Quem ensina" title="Eu sou o William Ferreira." />
-        <p>Sou arquiteto de sistemas inteligentes e criador da série Comandos Secretos do Claude. Trabalho com n8n, Supabase, WeWeb, GPTs e Claude construindo infraestrutura para IA e automações.</p>
-        <p>No meu perfil, mostro situações reais de trabalho, como atendimento e qualificação de leads para uma imobiliária e a construção pública de um projeto para uma escola de música.</p>
-        <a :href="instagram" target="_blank" rel="noopener noreferrer">Acompanhar no Instagram</a>
+        <UiSectionHeading id="about-title" label="William Ferreira · Data Impetus" title="Quem desenha o sistema também coloca a mão no código." />
+        <p>Sou arquiteto de sistemas inteligentes e criador da série <strong>Comandos Secretos do Claude</strong>. Trabalho com Claude Code, n8n, Supabase e WeWeb para construir sistemas e automações que sua equipe consegue operar, revisar e evoluir depois da entrega.</p>
+        <p>Em um app, site ou automação, cada parte tem uma responsabilidade clara. Assim, dá para melhorar uma etapa sem refazer o projeto inteiro.</p>
+        <a :href="instagram" target="_blank" rel="noopener noreferrer">Ver meu trabalho no Instagram</a>
       </div>
+      <article class="case" aria-labelledby="case-title">
+        <span class="label">CASO DE USO · IMOBILIÁRIA</span>
+        <h3 id="case-title">Do primeiro contato ao acompanhamento</h3>
+        <p>Uma automação que conecta o atendimento à rotina comercial.</p>
+        <ol>
+          <li>O lead chega e recebe uma resposta.</li>
+          <li>A IA qualifica o interesse.</li>
+          <li>O contato e o contexto entram no CRM.</li>
+          <li>A oportunidade segue para follow-up.</li>
+        </ol>
+      </article>
     </div>
   </section>
 </template>
 
 <style scoped>
-.layout { display: grid; grid-template-columns: .65fr 1fr; gap: clamp(22px, 6vw, 78px); align-items: center; }
-.profile { min-height: 230px; display: grid; place-content: center; justify-items: center; gap: 12px; background: radial-gradient(ellipse at 50% 42%, #57242c, transparent 70%), #1b1518; border: 1px solid #4b363b; border-radius: 10px; }
-.monogram { color: #ff6469; font: 700 clamp(3.5rem, 8vw, 6.2rem)/1 var(--display); letter-spacing: -.12em; padding-right: .12em; }
+.layout { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(22px, 6vw, 78px); align-items: center; }
+.case { padding: clamp(18px, 4vw, 38px); background: radial-gradient(ellipse at 0% 0%, #4a222b, transparent 80%), #1b1518; border: 1px solid #6b3d46; border-radius: 10px; }
+.label { display: block; margin-bottom: 12px; color: #ff9ca0; font: 500 .875rem/1.4 var(--mono); }
+h3 { font-size: clamp(1.4rem, 2.6vw, 2rem); }
+ol { margin: 16px 0 0; padding-left: 23px; }
+li { padding: 6px 0 6px 4px; }
+li::marker { color: #ff9ca0; font-family: var(--mono); }
 p { color: var(--muted); margin-top: 14px; }
-a:not(.brand) { display: inline-block; margin-top: 13px; text-underline-offset: 4px; }
-@media(max-width: 690px) { .layout { grid-template-columns: 1fr; } .profile { min-height: 155px; } }
+a { display: inline-block; margin-top: 13px; text-underline-offset: 4px; }
+@media(max-width: 740px) { .layout { grid-template-columns: 1fr; } }
 </style>
