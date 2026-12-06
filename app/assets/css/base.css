@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+:root {
+  color-scheme: dark;
+  --bg: #101012;
+  --surface: #171719;
+  --raised: #202023;
+  --line: #303035;
+  --text: #f6f4f2;
+  --muted: #b4b1b4;
+  --accent: #ff4d4d;
+  --action: #e62b32;
+  --display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --body: 'DM Sans', 'Segoe UI', sans-serif;
+  --mono: 'IBM Plex Mono', Consolas, monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.6 var(--body); }
+button, input { font: inherit; }
+a { color: inherit; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.1; }
+code { font-family: var(--mono); }
+::selection { color: white; background: #a8272d; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+[id] { scroll-margin-top: 24px; }
+.wrap { width: min(1184px, calc(100% - 56px)); margin-inline: auto; }
+.section { padding-block: clamp(62px, 8vw, 104px); }
+.skip-link { position: fixed; z-index: 10; top: 12px; left: 12px; padding: 12px; background: var(--bg); transform: translateY(-150%); }
+.skip-link:focus { transform: translateY(0); }
+@media (max-width: 600px) { .wrap { width: calc(100% - 36px); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+

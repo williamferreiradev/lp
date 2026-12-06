@@ -1,0 +1,30 @@
+<template>
+  <header id="inicio">
+    <div class="bar">
+      <div class="wrap inner">
+        <SiteBrand />
+        <nav aria-label="Navegação principal">
+          <a href="#metodo">Método</a>
+          <a href="#curso">Curso</a>
+          <a href="#materiais">Materiais</a>
+          <a href="#sobre">Sobre</a>
+        </nav>
+        <UiActionLink class="top-action" href="#curso">Conhecer o curso</UiActionLink>
+      </div>
+    </div>
+    <LandingHero />
+  </header>
+</template>
+
+<style scoped>
+.bar { border-bottom: 1px solid var(--line); background: #111113; }
+.inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 72px; }
+nav { display: flex; gap: clamp(16px, 3vw, 36px); align-items: center; }
+nav a { color: var(--muted); text-decoration: none; white-space: nowrap; font-size: .92rem; }
+nav a:hover { color: var(--text); }
+.top-action { min-height: 40px; padding-block: 6px; }
+@media (max-width: 740px) {
+  .inner { flex-wrap: wrap; padding-block: 13px; row-gap: 10px; }
+  nav { order: 3; flex-basis: 100%; justify-content: space-between; }
+}
+</style>
