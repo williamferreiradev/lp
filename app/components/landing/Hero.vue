@@ -1,3 +1,7 @@
+<script setup lang="ts">
+import { direct } from '~/data/landing'
+</script>
+
 <template>
   <section class="hero" aria-labelledby="hero-heading">
     <LandingHeroBackdrop />
@@ -7,7 +11,7 @@
         <h1 id="hero-heading">Eu construo a operação que a sua empresa quer ter <em>com IA.</em></h1>
         <p class="intro">Da decisão sobre onde usar IA à entrega do primeiro sistema funcionando. Eu desenho a estratégia, construo sites e apps e conecto atendimento, conteúdo e vendas ao processo que sua equipe usa todos os dias.</p>
         <div class="buttons">
-          <UiActionLink href="#contato">Quero conversar sobre meu projeto</UiActionLink>
+          <UiActionLink :href="direct" external>Quero conversar sobre meu projeto</UiActionLink>
           <UiActionLink href="#ofertas" variant="secondary">Ver soluções</UiActionLink>
         </div>
       </div>

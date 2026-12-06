@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { instagram } from '~/data/landing'
+import { direct } from '~/data/landing'
 </script>
 
 <template>
@@ -7,7 +7,7 @@ import { instagram } from '~/data/landing'
     <div class="wrap inner">
       <SiteBrand />
       <p>© {{ new Date().getFullYear() }} Data Impetus · William Ferreira da Silva</p>
-      <a :href="instagram" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a :href="direct" target="_blank" rel="noopener noreferrer">Direct do Instagram</a>
     </div>
   </footer>
 </template>

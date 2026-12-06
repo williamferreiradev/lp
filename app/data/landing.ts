@@ -1,5 +1,6 @@
-export const instagram = 'https://www.instagram.com/william.ferreira.dev/'
-export const direct = 'https://ig.me/m/william.ferreira.dev'
+const instagramHandle = 'william.ferreira.dev'
+export const instagram = `https://www.instagram.com/${instagramHandle}/`
+export const direct = `https://ig.me/m/${instagramHandle}`
 
 export const stats = [
   { value: '1.247', label: 'curtidas no reel mais curtido' },

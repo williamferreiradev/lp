@@ -1,3 +1,7 @@
+<script setup lang="ts">
+import { direct } from '~/data/landing'
+</script>
+
 <template>
   <header id="inicio">
     <div class="bar">
@@ -9,7 +13,7 @@
           <a href="#mentoria">Mentoria</a>
           <a href="#curso">Curso</a>
         </nav>
-        <UiActionLink class="top-action" href="#contato">Falar com o Will</UiActionLink>
+        <UiActionLink class="top-action" :href="direct" external>Falar com o Will</UiActionLink>
       </div>
     </div>
     <LandingHero />
