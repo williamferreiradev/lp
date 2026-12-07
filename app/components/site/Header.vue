@@ -13,6 +13,7 @@ import { direct } from '~/data/landing'
           <a href="#mentoria">Mentoria</a>
           <a href="#curso">Curso</a>
           <NuxtLink to="/prompt-editor">Prompt Editor</NuxtLink>
+          <NuxtLink to="/checklist-producao">Checklist</NuxtLink>
         </nav>
         <UiActionLink class="top-action" :href="direct" external>Falar com o Will</UiActionLink>
       </div>
