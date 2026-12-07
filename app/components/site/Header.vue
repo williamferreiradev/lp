@@ -12,6 +12,7 @@ import { direct } from '~/data/landing'
           <a href="#sobre">Sobre</a>
           <a href="#mentoria">Mentoria</a>
           <a href="#curso">Curso</a>
+          <NuxtLink to="/prompt-editor">Prompt Editor</NuxtLink>
         </nav>
         <UiActionLink class="top-action" :href="direct" external>Falar com o Will</UiActionLink>
       </div>
@@ -29,6 +30,6 @@ nav a:hover { color: var(--text); }
 .top-action { min-height: 40px; padding-block: 6px; }
 @media (max-width: 740px) {
   .inner { flex-wrap: wrap; padding-block: 13px; row-gap: 10px; }
-  nav { order: 3; flex-basis: 100%; justify-content: space-between; }
+  nav { order: 3; flex-basis: 100%; justify-content: space-between; flex-wrap: wrap; }
 }
 </style>
