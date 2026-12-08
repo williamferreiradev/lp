@@ -15,6 +15,7 @@ import { direct } from '~/data/landing'
           <NuxtLink to="/prompt-editor">Prompt Editor</NuxtLink>
           <NuxtLink to="/checklist-producao">Checklist</NuxtLink>
           <NuxtLink to="/editar">Editar Reels</NuxtLink>
+          <NuxtLink to="/duet">Duet</NuxtLink>
         </nav>
         <UiActionLink class="top-action" :href="direct" external>Falar com o Will</UiActionLink>
       </div>

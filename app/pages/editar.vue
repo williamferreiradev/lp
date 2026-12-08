@@ -30,6 +30,12 @@ useSeoMeta({
             <PromptCopyField :id="prompt.id" :label="prompt.label" :text="prompt.text" action="Copiar prompt" />
           </div>
         </section>
+
+        <section class="course" aria-labelledby="edit-course-title">
+          <h2 id="edit-course-title">Do Prompt à Produção</h2>
+          <p>Aprenda a estruturar projetos com IA, dividir o código em componentes e levar suas ideias à produção.</p>
+          <UiActionLink href="/#curso">Conhecer o curso</UiActionLink>
+        </section>
       </main>
     </div>
   </div>
@@ -49,4 +55,7 @@ code { color: #ffb39e; }
 .prompts { margin-top: 2.7rem; }
 .prompts h2 { font: 700 clamp(1.55rem, 5vw, 2.1rem)/1.15 var(--display); }
 .prompt { margin-top: .9rem; border: 1px solid #52464d; border-radius: 1rem; background: #1f1d21; }
+.course { margin-top: 2.7rem; padding: clamp(1.1rem, 5vw, 2rem); border: 1px solid #63454b; border-radius: 1rem; background: #251d21; }
+.course h2 { font: 700 clamp(1.55rem, 5vw, 2.1rem)/1.15 var(--display); }
+.course p { max-width: 42ch; margin-block: .65rem 1.15rem; color: var(--muted); }
 </style>
