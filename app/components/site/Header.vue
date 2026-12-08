@@ -14,6 +14,7 @@ import { direct } from '~/data/landing'
           <a href="#curso">Curso</a>
           <NuxtLink to="/prompt-editor">Prompt Editor</NuxtLink>
           <NuxtLink to="/checklist-producao">Checklist</NuxtLink>
+          <NuxtLink to="/editar">Editar Reels</NuxtLink>
         </nav>
         <UiActionLink class="top-action" :href="direct" external>Falar com o Will</UiActionLink>
       </div>
@@ -25,7 +26,7 @@ import { direct } from '~/data/landing'
 <style scoped>
 .bar { border-bottom: 1px solid var(--line); background: #111113; }
 .inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 72px; }
-nav { display: flex; gap: clamp(16px, 3vw, 36px); align-items: center; }
+nav { display: flex; gap: clamp(12px, 1.8vw, 24px); align-items: center; flex-wrap: wrap; }
 nav a { color: var(--muted); text-decoration: none; white-space: nowrap; font-size: .92rem; }
 nav a:hover { color: var(--text); }
 .top-action { min-height: 40px; padding-block: 6px; }
