@@ -4,7 +4,7 @@ Reel de 09/12: “Tua IA não copia o vídeo de referência?”
 CTA: Comenta GUIA.
 
 PRIMEIRA DM
-Fala! Vi que você comentou GUIA no reel da IA copiando o vídeo de referência. Quer o passo a passo pra fazer a IA analisar o vídeo quadro a quadro? Responde QUERO aqui. E já me segue pra eu poder te mandar? — Will
+Fala! Vi que você comentou GUIA no reel. Quer o prompt pra IA analisar teu vídeo de referência e listar os cortes, zooms e ganchos? Responde QUERO aqui. E já me segue pra eu poder te mandar? — Will
 
 SE A PESSOA AINDA NÃO SEGUE
 Vi que você ainda não me segue. Me segue aí e me avisa aqui com 'segui' que eu mando o guia na hora.
@@ -12,7 +12,7 @@ Vi que você ainda não me segue. Me segue aí e me avisa aqui com 'segui' que e
 DEPOIS DE CONFERIR O FOLLOW
 Confira se o perfil já recebeu o material. Se ainda não recebeu, envie a mensagem abaixo após a publicação da página e registre o @ como entregue no fluxo de DM.
 
-Tá aqui o passo a passo, mano: https://lpwill.vercel.app/guia
+Tá aqui o prompt, mano: https://lpwill.vercel.app/guia
 — Will
 
 Use GUIA só para o material de vídeo de referência. Se postar o reel mapa, use outra palavra no CTA do Guia de Comandos Secretos.
