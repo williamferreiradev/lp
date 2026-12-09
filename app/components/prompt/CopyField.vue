@@ -1,5 +1,16 @@
 <script setup lang="ts">
-const props = defineProps<{ id: string; label: string; text: string; action: string; primary?: boolean }>()
+const props = withDefaults(defineProps<{
+  id: string
+  label: string
+  text: string
+  action: string
+  primary?: boolean
+  rows?: number
+  successMessage?: string
+}>(), {
+  rows: 10,
+  successMessage: 'Prompt copiado. Agora é só colar na sua IA.',
+})
 const field = ref<HTMLTextAreaElement>()
 const copied = ref(false)
 const status = ref('')
@@ -23,7 +34,7 @@ async function copy(event: MouseEvent) {
   }
 
   status.value = copied.value
-    ? 'Prompt copiado. Agora é só colar na sua IA.'
+    ? props.successMessage
     : 'Texto selecionado. Use a opção Copiar do seu dispositivo.'
 }
 </script>
@@ -33,7 +44,7 @@ async function copy(event: MouseEvent) {
     <component :is="primary ? 'h2' : 'div'" :id="id + '-label'" class="label">{{ label }}</component>
     <button type="button" @click="copy">{{ copied ? 'Copiado!' : action }}</button>
   </div>
-  <textarea :id="id" ref="field" :value="text" rows="10" readonly spellcheck="false" :aria-labelledby="id + '-label'" />
+  <textarea :id="id" ref="field" :value="text" :rows="rows" readonly spellcheck="false" :aria-labelledby="id + '-label'" />
   <p class="status" role="status">{{ status }}</p>
 </template>
 
