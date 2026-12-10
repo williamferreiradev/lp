@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { communityUrl, installCommand, repositoryUrl, superpowersSkills } from '~/data/superpowers'
+import { networkingGroupUrl } from '~/data/landing'
+import { installCommand, repositoryUrl, superpowersSkills } from '~/data/superpowers'
 
 const title = '5 skills grátis do Claude Code'
 
@@ -42,7 +43,7 @@ useSeoMeta({
 
         <aside class="notice"><strong>Aviso:</strong> elas ativam sozinhas por contexto, não precisa chamar pelo nome.</aside>
         <p class="repository"><a :href="repositoryUrl" target="_blank" rel="noopener noreferrer">github.com/obra/superpowers</a></p>
-        <UiActionLink class="community" :href="communityUrl" external>Entrar no grupo do WhatsApp</UiActionLink>
+        <UiActionLink class="community" :href="networkingGroupUrl" external>Entrar no grupo do WhatsApp</UiActionLink>
       </main>
     </div>
   </div>

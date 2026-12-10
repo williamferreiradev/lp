@@ -1,6 +1,7 @@
 const instagramHandle = 'william.ferreira.dev'
 export const instagram = `https://www.instagram.com/${instagramHandle}/`
 export const direct = `https://ig.me/m/${instagramHandle}`
+export const networkingGroupUrl = 'https://chat.whatsapp.com/JOjrFHP3iudCpdd4FCW4Y2?s=cl&p=a&iam=2'
 
 export const stats = [
   { value: '1.247', label: 'curtidas no reel mais curtido' },

@@ -8,6 +8,7 @@ import { direct } from '~/data/landing'
       <div class="wrap inner">
         <SiteBrand />
         <nav aria-label="Navegação principal">
+          <NuxtLink to="/bio">Link na bio</NuxtLink>
           <a href="#ofertas">Soluções</a>
           <a href="#sobre">Sobre</a>
           <a href="#mentoria">Mentoria</a>
