@@ -42,23 +42,22 @@ useSeoMeta({ title, description, ogTitle: title, ogDescription: description })
 </template>
 
 <style scoped>
-.comparison { --text: #f4f7ff; --muted: #b9c5db; min-height: 100vh; background: radial-gradient(ellipse at 75% 0%, #1b3463, transparent 40rem), #0a101a; color: var(--text); }
+.comparison { --text: #fcf6ef; --muted: #d0c5cb; min-height: 100vh; background: radial-gradient(ellipse at 25% 2%, #351c22, transparent 33rem), #171618; color: var(--text); }
 .inner { width: min(56rem, calc(100% - 2rem)); margin-inline: auto; }
-.top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; border-bottom: 1px solid #35415a; padding-block: 1.15rem; font-weight: 700; }
-.top a { color: #b8ceff; text-underline-offset: 4px; }
+.top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; border-bottom: 1px solid #4b3a40; padding-block: 1.15rem; font-weight: 700; }
+.top a { color: #ffb39e; text-underline-offset: 4px; }
 main { padding-block: clamp(2.25rem, 8vw, 5rem) 3rem; }
 h1 { max-width: 15ch; font-size: clamp(2.65rem, 9vw, 6rem); line-height: .97; letter-spacing: -.065em; }
-h1 span { color: #ffae72; }
+h1 span { color: #ff7967; }
 .intro { max-width: 62ch; margin-block: 1rem 1.45rem; color: var(--muted); font-size: clamp(1rem, 2.8vw, 1.16rem); }
-.prompt { border: 1px solid #465a83; border-radius: 1rem; background: #182337; }
+.prompt { border: 1px solid #63454b; border-radius: 1rem; background: #251d21; }
 .prompt :deep(.toolbar) { align-items: flex-start; }
-.prompt :deep(textarea) { background: #0c1422; border-color: #465a83; }
 .whatsapp { min-height: 44px; padding-block: .5rem; background: #a7edba; color: #102519; }
 .whatsapp:hover { background: #c0f5cb; }
 .results { margin-top: clamp(2rem, 7vw, 3.5rem); }
 .results h2 { font-size: clamp(1.5rem, 6vw, 2.35rem); letter-spacing: -.035em; }
 ol { display: grid; gap: 1rem; margin-bottom: 0; padding-inline-start: 1.6rem; }
-li::marker { color: #ffae72; font-weight: 700; }
+li::marker { color: #ffb39e; font-weight: 700; }
 @media (max-width: 600px) {
   .prompt :deep(.actions) { width: 100%; flex-direction: column; align-items: stretch; }
 }
