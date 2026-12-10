@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { networkingGroupUrl } from '~/data/landing'
+
 const title = 'Como criar um perfil no Claude e escolher seu @'
 const description = 'Passo a passo em português para criar seu perfil no Claude, escolher o nome de usuário e publicar seus artefatos.'
 const sourceUrl = 'https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username'
@@ -18,7 +20,10 @@ useSeoMeta({ title, description, ogTitle: title, ogDescription: description })
         <h1>Como criar um perfil no Claude e escolher <span>seu @</span></h1>
         <p class="intro">Seu nome de usuário é o @ público da sua conta. Ele faz parte do endereço <code>claude.ai/u/seu-usuario</code>, onde você pode apresentar os artefatos que criou no Claude.</p>
         <p class="note"><strong>Quem pode usar:</strong> a criação de perfis e nomes de usuário está em beta no plano Ultra, pelo navegador. Tornar um perfil existente público exige Pro, Max ou Ultra em uma região elegível. O recurso não está disponível no app Claude Mobile.</p>
-        <UiActionLink class="start" href="https://claude.ai/" external>Abrir o Claude no navegador</UiActionLink>
+        <div class="start">
+          <UiActionLink href="https://claude.ai/" external>Abrir o Claude no navegador</UiActionLink>
+          <UiActionLink class="whatsapp" :href="networkingGroupUrl" external>Entrar no grupo do WhatsApp</UiActionLink>
+        </div>
 
         <ClaudeProfileCreateSteps class="section-block" />
 
@@ -99,7 +104,12 @@ h1 span, a:not(.action), code { color: #ffb39e; }
 a { text-underline-offset: 4px; }
 code { overflow-wrap: anywhere; }
 .intro { margin-top: 1rem; max-width: 60ch; font-size: clamp(1rem, 3vw, 1.18rem); }
-.start { margin-top: 1rem; }
+.start { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1rem; }
+.whatsapp { background: #a7edba; color: #102519; }
+.whatsapp:hover { background: #c0f5cb; }
+@media (max-width: 600px) {
+  .start { flex-direction: column; }
+}
 .section-block { margin-top: clamp(2.1rem, 6vw, 3.4rem); }
 h2 { font-size: clamp(1.55rem, 5vw, 2.15rem); letter-spacing: -.035em; }
 p, footer { color: var(--muted); }
