@@ -9,6 +9,7 @@ import { resources } from '~/data/landing'
       <div class="list">
         <LandingResourceCard v-for="item in resources" :key="item.title" v-bind="item" />
         <NuxtLink class="guide" to="/perfil-claude">Passo a passo: como criar seu perfil no Claude</NuxtLink>
+        <NuxtLink class="guide" to="/site">Crie um site 3D com IA: prompt e vídeos</NuxtLink>
       </div>
     </div>
   </section>
