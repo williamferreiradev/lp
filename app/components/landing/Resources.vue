@@ -8,6 +8,7 @@ import { resources } from '~/data/landing'
       <UiSectionHeading id="resources-title" label="Material gratuito" title="Comece por um exemplo." description="Abra uma referência e leve a ideia para o seu próximo projeto." />
       <div class="list">
         <LandingResourceCard v-for="item in resources" :key="item.title" v-bind="item" />
+        <NuxtLink class="guide" to="/perfil-claude">Passo a passo: como criar seu perfil no Claude</NuxtLink>
       </div>
     </div>
   </section>
@@ -16,4 +17,5 @@ import { resources } from '~/data/landing'
 <style scoped>
 .resources { border-block: 1px solid var(--line); background: #151517; }
 .list { margin-top: 28px; display: grid; gap: 10px; }
+.guide { justify-self: start; color: #ffb39e; font-weight: 700; text-underline-offset: 4px; }
 </style>
