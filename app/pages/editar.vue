@@ -22,6 +22,7 @@ useSeoMeta({
 
         <PromptSkillDownload href="/downloads/reel-motion-ui.zip" filename="reel-motion-ui.zip" />
         <p class="usage">Extraia o ZIP, abra o <code>SKILL.md</code> na sua ferramenta de edição com IA e use os prompts abaixo.</p>
+        <p class="usage"><NuxtLink class="guide-link" to="/editarvideo">Ver o passo a passo para editar vídeos com o Claude</NuxtLink></p>
 
         <section class="prompts" aria-labelledby="prompts-title">
           <h2 id="prompts-title">Prompts para copiar</h2>
@@ -51,6 +52,7 @@ h1 { font: 700 clamp(2.75rem, 10vw, 6rem)/1 var(--display); letter-spacing: -.06
 h1 span { color: #ff7967; }
 .intro { max-width: 36rem; margin-block: 1rem 1.6rem; color: var(--muted); font-size: clamp(1rem, 2.8vw, 1.2rem); }
 .usage, .prompts > p { margin-block: .85rem; color: var(--muted); }
+.guide-link { color: #ffb39e; text-underline-offset: 4px; }
 code { color: #ffb39e; }
 .prompts { margin-top: 2.7rem; }
 .prompts h2 { font: 700 clamp(1.55rem, 5vw, 2.1rem)/1.15 var(--display); }
